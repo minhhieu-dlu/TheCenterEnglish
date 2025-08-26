@@ -1,0 +1,50 @@
+@import "../../_globalColor";
+
+.search-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 2rem;
+  
+  .search-input {
+    width: 100%;
+    padding: 12px 45px 12px 15px;
+    border: 2px solid $buttonColor;
+    border-radius: 25px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: $lightBackground;
+    color: $textColor;
+    
+    &:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba($buttonColor, 0.3);
+    }
+  }
+  
+  .search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    color: $buttonColor;
+  }
+}
+
+.dark-mode {
+  .search-input {
+    background: $darkBackground;
+    border-color: $darkButtonColor;
+    color: $darkTextColor;
+    
+    &:focus {
+      box-shadow: 0 0 0 3px rgba($darkButtonColor, 0.3);
+    }
+  }
+  
+  .search-icon {
+    color: $darkButtonColor;
+  }
+}

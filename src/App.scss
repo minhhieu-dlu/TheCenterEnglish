@@ -1,23 +1,173 @@
 @import "./globalColor";
 
-.App {
-  text-align: center;
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode {
+  background-color: $darkBackground;
+  color: $darkTextColor;
+}
+
+.app-container {
   width: 100%;
-  overflow-x: hidden;
-}
-
-.App-logo {
-  height: 40vmin;
-}
-
-.App-header {
-  background-color: $appHeaderBG;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(0.625rem + 2vmin);
+  background-color: $lightBackground;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease;
+
+  &.dark-mode {
+    background-color: $darkBackground;
+    
+    .section-title {
+      color: $darkTextColor;
+    }
+    
+    .section-subtitle {
+      color: $darkSubTitle;
+    }
+    
+    .card {
+      background-color: $darkBackground1;
+      border-color: $darkButtonColor;
+      
+      &:hover {
+        box-shadow: 0 10px 30px -15px $darkCardShadow;
+      }
+    }
+    
+    .button {
+      &.primary {
+        background: $darkButtonColor;
+        color: $darkTextColor;
+        
+        &:hover {
+          background: darken($darkButtonColor, 10%);
+        }
+      }
+      
+      &.secondary {
+        border-color: $darkButtonColor;
+        color: $darkButtonColor;
+        
+        &:hover {
+          background: $darkButtonColor;
+          color: $darkTextColor;
+        }
+      }
+    }
+  
+  // Global animations
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes slideIn {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+  
+  // Global styles
+  .section-title {
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    color: $textColor;
+    margin-bottom: 2rem;
+    animation: fadeIn 1s ease-out;
+    
+    @media (max-width: 768px) {
+      font-size: 2rem;
+    }
+  }
+  
+  .section-subtitle {
+    font-size: 1.2rem;
+    color: $subTitle;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    animation: fadeIn 1s ease-out 0.3s forwards;
+    opacity: 0;
+  }
+  
+  // Card hover effects
+  .hover-card {
+    transition: all 0.3s ease;
+    
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px -15px $cardShadow;
+    }
+  }
+  
+  // Button styles
+  .button {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    
+    &.primary {
+      background: $buttonColor;
+      color: $lightBackground1;
+      
+      &:hover {
+        background: darken($buttonColor, 10%);
+        transform: translateY(-2px);
+      }
+    }
+    
+    &.secondary {
+      background: transparent;
+      border: 2px solid $buttonColor;
+      color: $buttonColor;
+      
+      &:hover {
+        background: $buttonColor;
+        color: $lightBackground1;
+      }
+    }
+  }
+  
+  // Loading animation
+  .loading {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    &::after {
+      content: "";
+      width: 50px;
+      height: 50px;
+      border: 5px solid $lightBackground1;
+      border-top-color: $buttonColor;
+      border-radius: 50%;
+      animation: loading 1s infinite linear;
+    }
+  }
+  
+  @keyframes loading {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
   color: $textColorDark;
 }
 

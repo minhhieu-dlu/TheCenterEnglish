@@ -1,0 +1,98 @@
+@import "../../_globalColor";
+
+.dark-mode-toggle {
+  position: relative;
+  margin-left: 1rem;
+  
+  .dark-mode-checkbox {
+    opacity: 0;
+    position: absolute;
+    
+    &:checked + .dark-mode-label {
+      background: $darkBackground;
+      
+      .toggle-ball {
+        transform: translateX(24px);
+      }
+      
+      .sun {
+        opacity: 0;
+        transform: rotate(180deg);
+      }
+      
+      .moon {
+        opacity: 1;
+        transform: rotate(0);
+      }
+    }
+  }
+  
+  .dark-mode-label {
+    cursor: pointer;
+    width: 50px;
+    height: 26px;
+    background: $lightBackground;
+    border-radius: 50px;
+    position: relative;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid $buttonColor;
+    transition: all 0.3s ease;
+    
+    &:hover {
+      .toggle-ball {
+        box-shadow: 0 0 10px $buttonColor;
+      }
+    }
+    
+    .sun, .moon {
+      width: 15px;
+      height: 15px;
+      color: $buttonColor;
+      transition: all 0.3s ease;
+    }
+    
+    .sun {
+      opacity: 1;
+      transform: rotate(0);
+    }
+    
+    .moon {
+      opacity: 0;
+      transform: rotate(-180deg);
+    }
+    
+    .toggle-ball {
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      background-color: $buttonColor;
+      border-radius: 50%;
+      top: 0;
+      left: 0;
+      transform: translateX(0);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+  }
+}
+
+// Dark mode styles
+.dark-mode {
+  .dark-mode-label {
+    border-color: $darkButtonColor;
+    
+    .sun, .moon {
+      color: $darkButtonColor;
+    }
+    
+    .toggle-ball {
+      background-color: $darkButtonColor;
+      
+      &:hover {
+        box-shadow: 0 0 10px $darkButtonColor;
+      }
+    }
+  }
+}

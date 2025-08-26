@@ -1,0 +1,123 @@
+@import "../../_globalColor";
+
+.contact-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: $lightBackground;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px -15px $cardShadow;
+  
+  h2 {
+    text-align: center;
+    color: $textColor;
+    margin-bottom: 1rem;
+  }
+  
+  p {
+    text-align: center;
+    color: $subTitle;
+    margin-bottom: 2rem;
+  }
+  
+  .contact-form {
+    .form-group {
+      margin-bottom: 1.5rem;
+      
+      input,
+      textarea {
+        width: 100%;
+        padding: 12px 15px;
+        border: 2px solid $buttonColor;
+        border-radius: 5px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+        background: $lightBackground1;
+        color: $textColor;
+        
+        &:focus {
+          outline: none;
+          box-shadow: 0 0 0 3px rgba($buttonColor, 0.3);
+        }
+      }
+      
+      textarea {
+        min-height: 150px;
+        resize: vertical;
+      }
+    }
+    
+    .submit-btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      font-weight: 600;
+      background: $buttonColor;
+      color: $lightBackground1;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      
+      &:hover:not(:disabled) {
+        transform: translateY(-2px);
+        background: darken($buttonColor, 10%);
+      }
+      
+      &:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+      }
+      
+      &.sending {
+        background: $buttonColor;
+      }
+      
+      &.success {
+        background: $successColor;
+      }
+      
+      &.error {
+        background: $errorColor;
+      }
+    }
+  }
+}
+
+.dark-mode {
+  .contact-form-container {
+    background: $darkBackground;
+    
+    h2 {
+      color: $darkTextColor;
+    }
+    
+    p {
+      color: $darkSubTitle;
+    }
+    
+    .contact-form {
+      .form-group {
+        input,
+        textarea {
+          background: $darkBackground1;
+          border-color: $darkButtonColor;
+          color: $darkTextColor;
+          
+          &:focus {
+            box-shadow: 0 0 0 3px rgba($darkButtonColor, 0.3);
+          }
+        }
+      }
+      
+      .submit-btn {
+        background: $darkButtonColor;
+        color: $darkTextColor;
+        
+        &:hover:not(:disabled) {
+          background: darken($darkButtonColor, 10%);
+        }
+      }
+    }
+  }
+}

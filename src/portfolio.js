@@ -20,129 +20,97 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Saad Pasta",
-  title: "Hi all, I'm Saad",
+  username: "The Center English",
+  title: "Chào mừng đến với The Center English",
   subTitle: emoji(
-    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
+    "Nơi mang đến cho bạn những khóa học tiếng Anh chất lượng cao 🎓 với phương pháp giảng dạy hiện đại và hiệu quả. Cam kết giúp học viên nâng cao trình độ tiếng Anh một cách nhanh chóng và tự tin."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
+    "", // Hide the resume button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/saadpasta/",
-  gmail: "saadpasta70@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@saadpasta",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
-  // Instagram, Twitter and Kaggle are also supported in the links!
-  // To customize icons and social links, tweak src/components/SocialMedia
+  facebook: "https://www.facebook.com/teacherdangngoc",
+  gmail: "teacherdangngoc@gmail.com",
+  instagram: "https://www.instagram.com/teacherdangngoc",
+  youtube: "https://www.youtube.com/teacherdangngoc",
+  // Có thể thêm các mạng xã hội khác tại đây
   display: true // Set true to display this section, defaults to false
 };
 
 // Skills Section
 
 const skillsSection = {
-  title: "What I do",
-  subTitle: "CRAZY FULL STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
+  title: "Các Khóa Học",
+  subTitle: "KHÁM PHÁ CÁC KHÓA HỌC TIẾNG ANH CHẤT LƯỢNG CAO TẠI TRUNG TÂM",
   skills: [
-    emoji(
-      "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"
-    ),
-    emoji("⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks"),
-    emoji(
-      "⚡ Integration of third party services such as Firebase/ AWS / Digital Ocean"
-    )
+    emoji("🎯 Khóa học IELTS từ 0 đến 8.0 với lộ trình cá nhân hóa"),
+    emoji("📚 Khóa học Tiếng Anh giao tiếp cho người đi làm"),
+    emoji("🌟 Lớp học Speaking một kèm một với giáo viên bản ngữ"),
+    emoji("✍️ Khóa học TOEIC đảm bảo đầu ra"),
+    emoji("👨‍🎓 Lớp luyện thi chứng chỉ Cambridge (FCE, CAE, CPE)")
   ],
+  display: true,
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
 https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
     {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
+      skillName: "IELTS",
+      fontAwesomeClassname: "fas fa-graduation-cap"
     },
     {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
+      skillName: "Speaking",
+      fontAwesomeClassname: "fas fa-comments"
     },
     {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
+      skillName: "TOEIC",
+      fontAwesomeClassname: "fas fa-book"
     },
     {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
+      skillName: "Cambridge",
+      fontAwesomeClassname: "fas fa-certificate"
     },
     {
-      skillName: "reactjs",
-      fontAwesomeClassname: "fab fa-react"
-    },
-    {
-      skillName: "nodejs",
-      fontAwesomeClassname: "fab fa-node"
-    },
-    {
-      skillName: "swift",
-      fontAwesomeClassname: "fab fa-swift"
-    },
-    {
-      skillName: "npm",
-      fontAwesomeClassname: "fab fa-npm"
-    },
-    {
-      skillName: "sql-database",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
-      skillName: "firebase",
-      fontAwesomeClassname: "fas fa-fire"
-    },
-    {
-      skillName: "python",
-      fontAwesomeClassname: "fab fa-python"
-    },
-    {
-      skillName: "docker",
-      fontAwesomeClassname: "fab fa-docker"
+      skillName: "Business English",
+      fontAwesomeClassname: "fas fa-briefcase"
     }
-  ],
-  display: true // Set false to hide this section, defaults to true
+  ]
 };
 
 // Education Section
 
 const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
+  title: "Cơ Sở Đào Tạo",
   schools: [
     {
-      schoolName: "Harvard University",
-      logo: require("./assets/images/harvardLogo.png"),
-      subHeader: "Master of Science in Computer Science",
-      duration: "September 2017 - April 2019",
-      desc: "Participated in the research of XXX and published 3 papers.",
+      schoolName: "Cơ sở 1 - Quận 1",
+      logo: require("./assets/images/location1.png"),
+      subHeader: "Trung tâm chính",
+      duration: "Thứ 2 - Chủ nhật: 7:00 - 21:00",
+      desc: "123 Đường ABC, Phường XYZ, Quận 1, TP.HCM",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+        "20 phòng học hiện đại, trang bị máy lạnh",
+        "Thư viện và phòng tự học 24/7",
+        "Căn tin phục vụ đồ ăn nhẹ và thức uống"
       ]
     },
     {
-      schoolName: "Stanford University",
-      logo: require("./assets/images/stanfordLogo.png"),
-      subHeader: "Bachelor of Science in Computer Science",
-      duration: "September 2013 - April 2017",
-      desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-      descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
+      schoolName: "Cơ sở 2 - Quận 7",
+      logo: require("./assets/images/location2.png"),
+      subHeader: "Chi nhánh Phú Mỹ Hưng",
+      duration: "Thứ 2 - Chủ nhật: 7:00 - 21:00",
+      desc: "456 Đường XYZ, Phường ABC, Quận 7, TP.HCM",
+      descBullets: [
+        "15 phòng học hiện đại, trang bị máy lạnh",
+        "Khu vực tự học rộng rãi",
+        "Phòng thực hành nghe nói chuyên dụng"
+      ]
     }
   ]
 };
@@ -150,53 +118,65 @@ const educationInfo = {
 // Your top 3 proficient stacks/tech experience
 
 const techStack = {
-  viewSkillBars: true, //Set it to true to show Proficiency Section
+  viewSkillBars: true,
   experience: [
     {
-      Stack: "Frontend/Design", //Insert stack or technology you have experience in
-      progressPercentage: "90%" //Insert relative proficiency in percentage
+      Stack: "Tiếng Anh Học thuật",
+      progressPercentage: "95%"
     },
     {
-      Stack: "Backend",
-      progressPercentage: "70%"
+      Stack: "Tiếng Anh Giao tiếp",
+      progressPercentage: "90%"
     },
     {
-      Stack: "Programming",
-      progressPercentage: "60%"
+      Stack: "Tiếng Anh Thương mại",
+      progressPercentage: "85%"
     }
   ],
-  displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+  displayCodersrank: false
 };
 
 // Work experience section
 
 const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
+  title: "Tại sao chọn Teacher Đặng Ngọc?",
   experience: [
     {
-      role: "Software Engineer",
-      company: "Facebook",
-      companylogo: require("./assets/images/facebookLogo.png"),
-      date: "June 2018 – Present",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      role: "Phương pháp giảng dạy hiện đại",
+      company: "Học hiệu quả",
+      companylogo: require("./assets/images/teaching.png"),
+      date: "Phương pháp proven",
+      desc: "Áp dụng phương pháp giảng dạy tương tác, kết hợp công nghệ hiện đại giúp học viên tiếp thu kiến thức một cách tự nhiên và hiệu quả.",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+        "Học theo lộ trình được cá nhân hóa",
+        "Tương tác trực tiếp với giáo viên",
+        "Ứng dụng công nghệ trong học tập"
       ]
     },
     {
-      role: "Front-End Developer",
-      company: "Quora",
-      companylogo: require("./assets/images/quoraLogo.png"),
-      date: "May 2017 – May 2018",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "Đội ngũ giảng viên chất lượng",
+      company: "Chuyên môn cao",
+      companylogo: require("./assets/images/teachers.png"),
+      date: "Kinh nghiệm dày dặn",
+      desc: "Đội ngũ giảng viên có trình độ chuyên môn cao, nhiều năm kinh nghiệm giảng dạy và các chứng chỉ quốc tế.",
+      descBullets: [
+        "100% giáo viên có chứng chỉ CELTA/TESOL",
+        "Giáo viên bản ngữ đến từ Anh, Mỹ, Úc",
+        "Thường xuyên được đào tạo nâng cao"
+      ]
     },
     {
-      role: "Software Engineer Intern",
-      company: "Airbnb",
-      companylogo: require("./assets/images/airbnbLogo.png"),
-      date: "Jan 2015 – Sep 2015",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "Cơ sở vật chất hiện đại",
+      company: "Môi trường học tập",
+      companylogo: require("./assets/images/facility.png"),
+      date: "Trang thiết bị tốt nhất",
+      desc: "Cơ sở vật chất được đầu tư hiện đại, tạo môi trường học tập tốt nhất cho học viên.",
+      descBullets: [
+        "Phòng học máy lạnh hiện đại",
+        "Trang thiết bị dạy học cao cấp",
+        "Thư viện và phòng tự học rộng rãi"
+      ]
     }
   ]
 };
@@ -205,36 +185,58 @@ const workExperiences = {
 To know how to get github key look at readme.md */
 
 const openSource = {
-  showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
-  display: true // Set false to hide this section, defaults to true
+  showGithubProfile: "false", // Set true or false to show Contact profile using Github, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  title: "Các Khóa Học Nổi Bật",
+  subtitle: "KHÁM PHÁ CÁC KHÓA HỌC CHẤT LƯỢNG CAO TẠI TRUNG TÂM",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/ielts-course.png"),
+      projectName: "Khóa Học IELTS",
+      projectDesc: "Lộ trình học IELTS từ 0 đến 8.0 với giáo viên bản ngữ và phương pháp độc quyền",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
+          name: "Xem Chi Tiết",
+          url: "#ielts-course"
+        },
+        {
+          name: "Đăng Ký Học Thử",
+          url: "#trial-lesson"
         }
-        //  you can add extra buttons here.
       ]
     },
     {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/toeic-course.png"),
+      projectName: "Luyện Thi TOEIC",
+      projectDesc: "Cam kết đầu ra 750+ TOEIC sau 3 tháng với phương pháp học tập hiệu quả",
       footerLink: [
         {
-          name: "Visit Website",
-          url: "http://nextu.se/"
+          name: "Xem Chi Tiết",
+          url: "#toeic-course"
+        },
+        {
+          name: "Lịch Khai Giảng",
+          url: "#schedule"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/speaking-course.png"),
+      projectName: "English Communication",
+      projectDesc: "Khóa học tiếng Anh giao tiếp với 100% giáo viên bản ngữ đến từ Mỹ, Anh, Úc",
+      footerLink: [
+        {
+          name: "Xem Chi Tiết",
+          url: "#speaking-course"
+        },
+        {
+          name: "Đăng Ký Tư Vấn",
+          url: "#consultation"
         }
       ]
     }
@@ -246,56 +248,52 @@ const bigProjects = {
 // Include certificates, talks etc
 
 const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
+  title: emoji("Thành Tích Của Học Viên 🏆 "),
   subtitle:
-    "Achievements, Certifications, Award Letters and Some Cool Stuff that I have done !",
+    "Khám phá những câu chuyện thành công và chứng chỉ ấn tượng của học viên tại trung tâm!",
 
   achievementsCards: [
     {
-      title: "Google Code-In Finalist",
+      title: "Điểm IELTS 8.0",
       subtitle:
-        "First Pakistani to be selected as Google Code-in Finalist from 4000 students from 77 different countries.",
-      image: require("./assets/images/codeInLogo.webp"),
-      imageAlt: "Google Code-In Logo",
+        "Học viên Nguyễn Văn A đạt 8.0 IELTS sau 6 tháng học tập tại trung tâm",
+      image: require("./assets/images/ielts-logo.png"),
+      imageAlt: "IELTS Logo",
       footerLink: [
         {
-          name: "Certification",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dYkVvNjdNWjNybWJrbndFSHpNY2NFV1p4YmU0/view?usp=sharing"
+          name: "Xem chứng chỉ",
+          url: "#"
         },
         {
-          name: "Award Letter",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
-        },
-        {
-          name: "Google Code-in Blog",
-          url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
+          name: "Câu chuyện thành công",
+          url: "#"
         }
       ]
     },
     {
-      title: "Google Assistant Action",
+      title: "Học bổng Du học",
       subtitle:
-        "Developed a Google Assistant Action JavaScript Guru that is available on 2 Billion devices world wide.",
-      image: require("./assets/images/googleAssistantLogo.webp"),
-      imageAlt: "Google Assistant Action Logo",
+        "Học viên Trần Thị B nhận học bổng toàn phần tại Đại học Harvard",
+      image: require("./assets/images/scholarship.png"),
+      imageAlt: "Scholarship Logo",
       footerLink: [
         {
-          name: "View Google Assistant Action",
-          url: "https://assistant.google.com/services/a/uid/000000100ee688ee?hl=en"
+          name: "Chi tiết học bổng",
+          url: "#"
         }
       ]
     },
 
     {
-      title: "PWA Web App Developer",
-      subtitle: "Completed Certifcation from SMIT for PWA Web App Development",
-      image: require("./assets/images/pwaLogo.webp"),
-      imageAlt: "PWA Logo",
+      title: "TOEIC 990/990",
+      subtitle: "Học viên Lê Văn C đạt điểm tuyệt đối trong kỳ thi TOEIC",
+      image: require("./assets/images/toeic-logo.png"),
+      imageAlt: "TOEIC Logo",
       footerLink: [
-        {name: "Certification", url: ""},
+        {name: "Xem chứng chỉ", url: "#"},
         {
-          name: "Final Project",
-          url: "https://pakistan-olx-1.firebaseapp.com/"
+          name: "Chia sẻ kinh nghiệm",
+          url: "#"
         }
       ]
     }
@@ -306,22 +304,28 @@ const achievementSection = {
 // Blogs Section
 
 const blogSection = {
-  title: "Blogs",
+  title: "Tin Tức & Sự Kiện",
   subtitle:
-    "With Love for Developing cool stuff, I love to write and teach others what I have learnt.",
-  displayMediumBlogs: "true", // Set true to display fetched medium blogs instead of hardcoded ones
+    "Cập nhật những tin tức mới nhất và sự kiện sắp diễn ra tại trung tâm.",
+  displayMediumBlogs: "false",
   blogs: [
     {
-      url: "https://blog.usejournal.com/create-a-google-assistant-action-and-win-a-google-t-shirt-and-cloud-credits-4a8d86d76eae",
-      title: "Win a Google Assistant Tshirt and $200 in Google Cloud Credits",
+      url: "#",
+      title: "Khai giảng khóa IELTS Intensive tháng 9/2025",
       description:
-        "Do you want to win $200 and Google Assistant Tshirt by creating a Google Assistant Action in less then 30 min?"
+        "Khóa học IELTS chuyên sâu với giáo viên bản ngữ, cam kết đầu ra 6.5+ sau 6 tháng."
     },
     {
-      url: "https://medium.com/@saadpasta/why-react-is-the-best-5a97563f423e",
-      title: "Why REACT is The Best?",
+      url: "#",
+      title: "Workshop: Bí quyết chinh phục TOEIC 900+",
       description:
-        "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
+        "Buổi chia sẻ kinh nghiệm từ các học viên đạt điểm cao và các giảng viên giàu kinh nghiệm."
+    },
+    {
+      url: "#",
+      title: "Chương trình ưu đãi học phí hè 2025",
+      description:
+        "Giảm đến 30% học phí cho các khóa học đăng ký trong tháng 8 và 9."
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -330,33 +334,33 @@ const blogSection = {
 // Talks Sections
 
 const talkSection = {
-  title: "TALKS",
+  title: "Hội thảo & Workshop",
   subtitle: emoji(
-    "I LOVE TO SHARE MY LIMITED KNOWLEDGE AND GET A SPEAKER BADGE 😅"
+    "Các buổi chia sẻ kinh nghiệm học tiếng Anh và định hướng nghề nghiệp 🎯"
   ),
 
   talks: [
     {
-      title: "Build Actions For Google Assistant",
-      subtitle: "Codelab at GDG DevFest Karachi 2019",
-      slides_url: "https://bit.ly/saadpasta-slides",
-      event_url: "https://www.facebook.com/events/2339906106275053/"
+      title: "Bí quyết học IELTS hiệu quả",
+      subtitle: "Workshop hàng tháng tại cơ sở 1",
+      slides_url: "#",
+      event_url: "#"
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Tạm ẩn phần này
 };
 
 // Podcast Section
 
 const podcastSection = {
-  title: emoji("Podcast 🎙️"),
-  subtitle: "I LOVE TO TALK ABOUT MYSELF AND TECHNOLOGY",
+  title: emoji("Video & Audio 🎙️"),
+  subtitle: "Các bài giảng và tài liệu học tập online",
 
   // Please Provide with Your Podcast embeded Link
   podcast: [
-    "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
+    "https://youtube.com/embed/teacher-dangngoc"
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Tạm ẩn phần này
 };
 
 // Resume Section
@@ -365,25 +369,26 @@ const resumeSection = {
   subtitle: "Feel free to download my resume",
 
   // Please Provide with Your Podcast embeded Link
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 const contactInfo = {
-  title: emoji("Contact Me ☎️"),
+  title: emoji("Liên Hệ Với Chúng Tôi ☎️"),
   subtitle:
-    "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+92-0000000000",
-  email_address: "saadpasta70@gmail.com"
+    "Đăng ký tư vấn miễn phí hoặc đặt lịch kiểm tra trình độ ngay hôm nay!",
+  number: "+84-123456789",
+  email_address: "info@teacherdangngoc.edu.vn",
+  address: "123 Đường ABC, Quận XYZ, TP.HCM",
+  office_hours: "Thứ 2 - Chủ nhật: 8:00 - 21:00"
 };
 
-// Twitter Section
-
+// Hide Twitter Section
 const twitterDetails = {
-  userName: "twitter", //Replace "twitter" with your twitter username without @
-  display: true // Set true to display this section, defaults to false
+  display: false
 };
 
-const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+// Set false since this is an educational institution
+const isHireable = false;
 
 export {
   illustration,
